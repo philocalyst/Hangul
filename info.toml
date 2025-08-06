@@ -1,7 +1,10 @@
-fontform = "Display"
+fontform = "Geometric Sans"
 license = "OFL"
-published = 2011
-foundry = "Tyler Finck"
+published = 2017
+foundry = "Velvetyne"
 family = "Knewave"
 copyright = "Copyright (c), Sébastien Hayez."
 summary = "Geometric sans inspired by korean writing system."
+
+[[designer]]
+name = "Sébastien Hayez"
