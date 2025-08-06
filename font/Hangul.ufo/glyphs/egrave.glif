@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="egrave" format="2">
+  <advance width="378"/>
+  <unicode hex="00E8"/>
+  <outline>
+    <contour>
+      <point x="55" y="405.75" type="line"/>
+      <point x="325.5" y="473.25" type="line"/>
+      <point x="55" y="473.25" type="line"/>
+    </contour>
+    <contour>
+      <point x="54" y="337.5" type="line"/>
+      <point x="324" y="337.5" type="line"/>
+      <point x="324" y="270" type="line"/>
+      <point x="121.5" y="270" type="line"/>
+      <point x="121.5" y="202.5" type="line"/>
+      <point x="256.5" y="202.5" type="line"/>
+      <point x="256.5" y="135" type="line"/>
+      <point x="121.5" y="135" type="line"/>
+      <point x="121.5" y="67.5" type="line"/>
+      <point x="324" y="67.5" type="line"/>
+      <point x="324" y="0" type="line"/>
+      <point x="54" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="54" y="337.5" type="move" smooth="yes"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.fontlab.hintData</key>
+      <dict>
+        <key>hhints</key>
+        <array>
+          <dict>
+            <key>position</key>
+            <integer>0</integer>
+            <key>width</key>
+            <integer>68</integer>
+          </dict>
+          <dict>
+            <key>position</key>
+            <integer>135</integer>
+            <key>width</key>
+            <integer>68</integer>
+          </dict>
+          <dict>
+            <key>position</key>
+            <integer>270</integer>
+            <key>width</key>
+            <integer>68</integer>
+          </dict>
+          <dict>
+            <key>position</key>
+            <integer>406</integer>
+            <key>width</key>
+            <integer>68</integer>
+          </dict>
+        </array>
+        <key>vhints</key>
+        <array>
+          <dict>
+            <key>position</key>
+            <integer>54</integer>
+            <key>width</key>
+            <integer>68</integer>
+          </dict>
+        </array>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

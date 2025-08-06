@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="braceleft" format="2">
+  <advance width="338"/>
+  <unicode hex="007B"/>
+  <outline>
+    <contour>
+      <point x="219.625" y="472.5" type="curve" smooth="yes"/>
+      <point x="287.125" y="472.5" type="line"/>
+      <point x="287.125" y="405" type="line"/>
+      <point x="219.625" y="405" type="line" smooth="yes"/>
+      <point x="163.727" y="405"/>
+      <point x="118.375" y="359.692"/>
+      <point x="118.375" y="303.75" type="curve"/>
+      <point x="146.617" y="325.02"/>
+      <point x="181.599" y="337.5"/>
+      <point x="219.626" y="337.5" type="curve"/>
+      <point x="219.626" y="270" type="line"/>
+      <point x="189.685" y="270"/>
+      <point x="162.79" y="256.934"/>
+      <point x="144.274" y="236.25" type="curve"/>
+      <point x="162.79" y="215.625"/>
+      <point x="189.685" y="202.5"/>
+      <point x="219.626" y="202.5" type="curve"/>
+      <point x="219.626" y="135" type="line"/>
+      <point x="181.599" y="135"/>
+      <point x="146.617" y="147.48"/>
+      <point x="118.375" y="168.75" type="curve"/>
+      <point x="118.375" y="112.837"/>
+      <point x="163.727" y="67.5"/>
+      <point x="219.625" y="67.5" type="curve" smooth="yes"/>
+      <point x="287.125" y="67.5" type="line"/>
+      <point x="287.125" y="0" type="line"/>
+      <point x="219.625" y="0" type="line" smooth="yes"/>
+      <point x="126.402" y="0"/>
+      <point x="50.875" y="75.5713"/>
+      <point x="50.875" y="168.75" type="curve" smooth="yes"/>
+      <point x="50.875" y="192.773"/>
+      <point x="56.0898" y="215.625"/>
+      <point x="65.1133" y="236.25" type="curve"/>
+      <point x="56.0898" y="256.934"/>
+      <point x="50.875" y="279.712"/>
+      <point x="50.875" y="303.75" type="curve" smooth="yes"/>
+      <point x="50.875" y="396.973"/>
+      <point x="126.402" y="472.5"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.fontlab.hintData</key>
+      <dict>
+        <key>hhints</key>
+        <array>
+          <dict>
+            <key>position</key>
+            <integer>0</integer>
+            <key>width</key>
+            <integer>68</integer>
+          </dict>
+          <dict>
+            <key>position</key>
+            <integer>135</integer>
+            <key>width</key>
+            <integer>68</integer>
+          </dict>
+          <dict>
+            <key>position</key>
+            <integer>270</integer>
+            <key>width</key>
+            <integer>68</integer>
+          </dict>
+          <dict>
+            <key>position</key>
+            <integer>405</integer>
+            <key>width</key>
+            <integer>68</integer>
+          </dict>
+        </array>
+        <key>vhints</key>
+        <array>
+          <dict>
+            <key>position</key>
+            <integer>51</integer>
+            <key>width</key>
+            <integer>68</integer>
+          </dict>
+        </array>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="Y" format="2">
+  <advance width="428"/>
+  <unicode hex="0059"/>
+  <outline>
+    <contour>
+      <point x="180.25" y="338.102" type="line"/>
+      <point x="247.75" y="338.102" type="line"/>
+      <point x="247.75" y="74.0781" type="line"/>
+      <point x="287.066" y="88.0234"/>
+      <point x="315.25" y="125.274"/>
+      <point x="315.25" y="169.353" type="curve"/>
+      <point x="382.75" y="169.353" type="line"/>
+      <point x="382.75" y="87.7314"/>
+      <point x="324.801" y="19.6455"/>
+      <point x="247.75" y="4.00098" type="curve"/>
+      <point x="247.75" y="-201.897" type="line"/>
+      <point x="180.25" y="-201.897" type="line"/>
+      <point x="180.25" y="4.00098" type="line"/>
+      <point x="103.199" y="19.6455"/>
+      <point x="45.25" y="87.7314"/>
+      <point x="45.25" y="169.353" type="curve"/>
+      <point x="112.75" y="169.353" type="line"/>
+      <point x="112.75" y="125.274"/>
+      <point x="140.934" y="88.0234"/>
+      <point x="180.25" y="74.0781" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.fontlab.hintData</key>
+      <dict>
+        <key>hhints</key>
+        <array>
+          <dict>
+            <key>position</key>
+            <integer>318</integer>
+            <key>width</key>
+            <integer>20</integer>
+          </dict>
+          <dict>
+            <key>position</key>
+            <integer>318</integer>
+            <key>width</key>
+            <integer>20</integer>
+          </dict>
+        </array>
+        <key>vhints</key>
+        <array>
+          <dict>
+            <key>position</key>
+            <integer>45</integer>
+            <key>width</key>
+            <integer>68</integer>
+          </dict>
+          <dict>
+            <key>position</key>
+            <integer>180</integer>
+            <key>width</key>
+            <integer>68</integer>
+          </dict>
+          <dict>
+            <key>position</key>
+            <integer>315</integer>
+            <key>width</key>
+            <integer>68</integer>
+          </dict>
+        </array>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

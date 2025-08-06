@@ -1,0 +1,43 @@
+languagesystem DFLT dflt;
+languagesystem latn dflt;
+
+
+# GPOS 
+
+
+lookup kernHorizontalKerninginLatinlookup0 {
+  lookupflag 0;
+    pos \a \j -67;
+    pos \i \j -98;
+    pos \l \j -90;
+    pos \m \j -67;
+} kernHorizontalKerninginLatinlookup0;
+
+feature kern {
+
+ script DFLT;
+     language dflt ;
+      lookup kernHorizontalKerninginLatinlookup0;
+
+ script latn;
+     language dflt ;
+      lookup kernHorizontalKerninginLatinlookup0;
+} kern;
+#Mark attachment classes (defined in GDEF, used in lookupflags)
+
+@GDEF_Simple = [\space \exclam \quotedbl \numbersign \percent \ampersand 
+	\quotesingle \parenleft \parenright \plus \comma \hyphen \period \slash \zero 
+	\one \two \three \four \five \six \seven \eight \nine \colon \semicolon \less \equal 
+	\greater \question \at \A \B \C \D \E \F \G \H \I \J \K \L \M \N \O \P \Q \R \S \T \U \V \W \X \Y \Z 
+	\bracketleft \backslash \bracketright \underscore \a \b \c \d \e \f \g \h \i \j \k \l \m 
+	\n \o \p \q \r \s \t \u \v \w \x \y \z \braceleft \bar \braceright \sterling \section 
+	\copyright \guillemotleft \paragraph \guillemotright \Agrave \Aacute 
+	\Acircumflex \Atilde \Adieresis \Aring \AE \Egrave \Eacute \Ecircumflex 
+	\Edieresis \agrave \aacute \acircumflex \atilde \adieresis \ae \egrave \eacute 
+	\ecircumflex \edieresis \OE \oe ];
+
+table GDEF {
+  GlyphClassDef @GDEF_Simple, , , ;
+
+} GDEF;
+

@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="z" format="2">
+  <advance width="384"/>
+  <unicode hex="007A"/>
+  <outline>
+    <contour>
+      <point x="56.9121" y="337.5" type="line"/>
+      <point x="327.088" y="337.5" type="line"/>
+      <point x="327.088" y="202.5" type="line"/>
+      <point x="259.764" y="202.5" type="line"/>
+      <point x="259.764" y="270" type="line"/>
+      <point x="56.9121" y="270" type="line"/>
+    </contour>
+    <contour>
+      <point x="259.764" y="202.5" type="line"/>
+      <point x="259.764" y="135" type="line"/>
+      <point x="192.264" y="135" type="line"/>
+      <point x="192.264" y="202.5" type="line"/>
+    </contour>
+    <contour>
+      <point x="57.0879" y="135" type="line"/>
+      <point x="124.764" y="135" type="line"/>
+      <point x="124.764" y="67.5" type="line"/>
+      <point x="326.912" y="67.5" type="line"/>
+      <point x="326.912" y="0" type="line"/>
+      <point x="57.0879" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="57.0879" y="135" type="move" smooth="yes"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.fontlab.hintData</key>
+      <dict>
+        <key>hhints</key>
+        <array>
+          <dict>
+            <key>position</key>
+            <integer>0</integer>
+            <key>width</key>
+            <integer>68</integer>
+          </dict>
+          <dict>
+            <key>position</key>
+            <integer>0</integer>
+            <key>width</key>
+            <integer>135</integer>
+          </dict>
+          <dict>
+            <key>position</key>
+            <integer>135</integer>
+            <key>width</key>
+            <integer>68</integer>
+          </dict>
+          <dict>
+            <key>position</key>
+            <integer>202</integer>
+            <key>width</key>
+            <integer>135</integer>
+          </dict>
+          <dict>
+            <key>position</key>
+            <integer>270</integer>
+            <key>width</key>
+            <integer>68</integer>
+          </dict>
+        </array>
+        <key>vhints</key>
+        <array>
+          <dict>
+            <key>position</key>
+            <integer>57</integer>
+            <key>width</key>
+            <integer>68</integer>
+          </dict>
+          <dict>
+            <key>position</key>
+            <integer>192</integer>
+            <key>width</key>
+            <integer>68</integer>
+          </dict>
+          <dict>
+            <key>position</key>
+            <integer>260</integer>
+            <key>width</key>
+            <integer>67</integer>
+          </dict>
+        </array>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

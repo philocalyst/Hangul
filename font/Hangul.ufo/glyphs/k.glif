@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="k" format="2">
+  <advance width="339"/>
+  <unicode hex="006B"/>
+  <outline>
+    <contour>
+      <point x="241.072" y="306.152" type="line"/>
+      <point x="288.826" y="258.385" type="line"/>
+      <point x="165.428" y="135.001" type="line"/>
+      <point x="117.674" y="182.682" type="line"/>
+    </contour>
+    <contour>
+      <point x="185.174" y="0.000976562" type="line"/>
+      <point x="185.174" y="135.001" type="line"/>
+      <point x="252.674" y="135.001" type="line"/>
+      <point x="252.674" y="0.000976562" type="line"/>
+    </contour>
+    <contour>
+      <point x="50.1738" y="0.000976562" type="line"/>
+      <point x="50.1738" y="472.501" type="line"/>
+      <point x="117.674" y="472.501" type="line"/>
+      <point x="117.674" y="0.000976562" type="line"/>
+    </contour>
+    <contour>
+      <point x="50.1738" y="0.000976562" type="move" smooth="yes"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.fontlab.hintData</key>
+      <dict>
+        <key>hhints</key>
+        <array>
+          <dict>
+            <key>position</key>
+            <integer>0</integer>
+            <key>width</key>
+            <integer>135</integer>
+          </dict>
+          <dict>
+            <key>position</key>
+            <integer>452</integer>
+            <key>width</key>
+            <integer>20</integer>
+          </dict>
+        </array>
+        <key>vhints</key>
+        <array>
+          <dict>
+            <key>position</key>
+            <integer>50</integer>
+            <key>width</key>
+            <integer>68</integer>
+          </dict>
+          <dict>
+            <key>position</key>
+            <integer>185</integer>
+            <key>width</key>
+            <integer>68</integer>
+          </dict>
+        </array>
+      </dict>
+    </dict>
+  </lib>
+</glyph>
